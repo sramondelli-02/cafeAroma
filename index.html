@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Aroma - Moderno & Artesanal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Café<span>Aroma</span></div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#menu">Menú</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+        <div class="burger" id="burger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <header id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>El café que despierta tus sentidos</h1>
+            <p>Granos seleccionados y tostados artesanalmente para una experiencia única.</p>
+            <a href="#menu" class="btn">Ver Menú</a>
+        </div>
+    </header>
+
+    <section id="nosotros" class="about">
+        <h2>Nuestra Pasión</h2>
+        <p>En Café Aroma nos apasiona la perfección. Cada taza está elaborada por baristas certificados utilizando métodos de extracción modernos y granos de especialidad de origen ético.</p>
+    </section>
+
+    <section id="menu" class="menu-section">
+        <h2>Nuestro Menú</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <h3>Espresso</h3>
+                <p>Intenso y concentrado, con una crema perfecta.</p>
+                <span class="price">$2.50</span>
+            </div>
+            <div class="menu-item">
+                <h3>Cappuccino</h3>
+                <p>Espresso con leche vaporizada y abundante espuma.</p>
+                <span class="price">$3.50</span>
+            </div>
+            <div class="menu-item">
+                <h3>Flat White</h3>
+                <p>Doble shot de espresso con una capa fina de leche aterciopelada.</p>
+                <span class="price">$3.80</span>
+            </div>
+            <div class="menu-item">
+                <h3>Cold Brew</h3>
+                <p>Café extraído en frío por 12 horas, refrescante y suave.</p>
+                <span class="price">$4.00</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="contact">
+        <h2>Visítanos</h2>
+        <div class="contact-container">
+            <form class="contact-form">
+                <input type="text" placeholder="Tu Nombre" required>
+                <input type="email" placeholder="Tu Email" required>
+                <textarea placeholder="Tu Mensaje" rows="5" required></textarea>
+                <button type="submit" class="btn">Enviar Mensaje</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Café Aroma. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
